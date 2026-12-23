@@ -1,4 +1,4 @@
-# AI312 Smart Library — book recommendation coursework
+# AI312 Smart Library: book recommendation coursework
 
 Three scripts for **AI312 Computational Intelligence**, built around one
 question: how does a system decide which book to recommend to a reader?
@@ -16,7 +16,7 @@ question: how does a system decide which book to recommend to a reader?
 | `fuzzy_book_recommender.py` | Mamdani fuzzy system, 3 inputs → one recommendation score | NumPy |
 | `genetic_algorithm_minimizer.py` | Genetic algorithm minimising `x² + y²` | Matplotlib |
 | `ann_book_rating.py` | Multi-layer perceptron predicting a book's average rating | NumPy, pandas, Matplotlib, scikit-learn |
-| `books.csv` | The book catalogue the ANN script trains on | — |
+| `books.csv` | The book catalogue the ANN script trains on | none |
 
 Install everything at once:
 
